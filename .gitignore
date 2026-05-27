@@ -1,0 +1,17 @@
+# Model files (Large binaries)
+shape_predictor_68_face_landmarks.dat
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.venv/
+venv/
+env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
